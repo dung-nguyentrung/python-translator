@@ -1,0 +1,2059 @@
+[
+    {
+        "id": 151,
+        "hanzi": "吧",
+        "pinyin": "ba",
+        "translations": [
+            "(modal particle indicating suggestion or surmise)",
+            "...right?",
+            "...OK?",
+            "...I presume."
+        ],
+        "vietnamese": "(Hạt phương thức chỉ ra gợi ý hoặc phỏng đoán), ... phải không ?, ... OK ?, ... Tôi đoán.",
+        "audio": "/audio/ba5.mp3"
+    },
+    {
+        "id": 152,
+        "hanzi": "白",
+        "pinyin": "bái",
+        "translations": [
+            "white",
+            "snowy",
+            "pure",
+            "bright",
+            "empty",
+            "blank",
+            "plain",
+            "clear",
+            "to make clear",
+            "in vain",
+            "gratuitous",
+            "free of charge",
+            "reactionary",
+            "anti-communist",
+            "funeral",
+            "to stare coldly",
+            "to write wrong character",
+            "to state",
+            "to explain",
+            "vernacular",
+            "spoken lines in opera"
+        ],
+        "vietnamese": "Trắng, tuyết, thuần khiết, sáng, trống rỗng, trống, rõ ràng, để làm rõ, vô ích, vô cớ, miễn phí, phản động, chống cộng, tang lễ",
+        "audio": "/audio/bai2.mp3"
+    },
+    {
+        "id": 153,
+        "hanzi": "百",
+        "pinyin": "bǎi",
+        "translations": [
+            "hundred",
+            "numerous",
+            "all kinds of"
+        ],
+        "vietnamese": "Hàng trăm, nhiều, tất cả các loại",
+        "audio": "/audio/bai3.mp3"
+    },
+    {
+        "id": 154,
+        "hanzi": "帮助",
+        "pinyin": "bāng zhù",
+        "translations": [
+            "assistance",
+            "aid",
+            "to help",
+            "to assist"
+        ],
+        "vietnamese": "hỗ trợ, hỗ trợ, giúp đỡ, để hỗ trợ",
+        "audio": "/audio/bang_zhu4.mp3"
+    },
+    {
+        "id": 155,
+        "hanzi": "报纸",
+        "pinyin": "bào zhǐ",
+        "translations": [
+            "newspaper",
+            "newsprint",
+            "CL:份",
+            "期",
+            "張|张[zhāng]"
+        ],
+        "vietnamese": "Báo, Báo chí, CL: 份, 期, 張 | [Zhāng]",
+        "audio": "/audio/bao_zhi3.mp3"
+    },
+    {
+        "id": 156,
+        "hanzi": "比",
+        "pinyin": "bǐ",
+        "translations": [
+            "(particle used for comparison and \"-er than\")",
+            "to compare",
+            "to contrast",
+            "to gesture (with hands)",
+            "ratio"
+        ],
+        "vietnamese": "(Hạt được sử dụng để so sánh và \"-er so với\"), để so sánh, với độ tương phản, với cử chỉ (bằng tay)",
+        "audio": "/audio/bi3.mp3"
+    },
+    {
+        "id": 157,
+        "hanzi": "别",
+        "pinyin": "bié",
+        "translations": [
+            "to leave",
+            "to depart",
+            "to separate",
+            "to distinguish",
+            "to classify",
+            "other",
+            "another",
+            "do not",
+            "must not",
+            "to pin"
+        ],
+        "vietnamese": "rời đi, khởi hành, để tách, phân biệt, phân loại, khác, người khác, không, không được, không được,",
+        "audio": "/audio/bie2.mp3"
+    },
+    {
+        "id": 158,
+        "hanzi": "长",
+        "pinyin": "cháng",
+        "translations": [
+            "length",
+            "long",
+            "forever",
+            "always",
+            "constantly"
+        ],
+        "vietnamese": "chiều dài, dài, mãi mãi, luôn luôn, liên tục",
+        "audio": "/audio/chang2.mp3"
+    },
+    {
+        "id": 159,
+        "hanzi": "唱歌",
+        "pinyin": "chàng gē",
+        "translations": [
+            "to sing a song"
+        ],
+        "vietnamese": "hát một bài hát",
+        "audio": "/audio/chang_ge1.mp3"
+    },
+    {
+        "id": 160,
+        "hanzi": "出",
+        "pinyin": "chū",
+        "translations": [
+            "to go out",
+            "to come out",
+            "to occur",
+            "to produce",
+            "to go beyond",
+            "to rise",
+            "to put forth",
+            "to happen",
+            "classifier for dramas",
+            "plays",
+            "operas etc"
+        ],
+        "vietnamese": "đi ra ngoài, đi ra ngoài, xảy ra, sản xuất, vượt xa, vươn lên, đưa ra, xảy ra, phân loại cho các bộ phim truyền hình, vở kịch, opera, v.v.",
+        "audio": "/audio/chu1.mp3"
+    },
+    {
+        "id": 161,
+        "hanzi": "穿",
+        "pinyin": "chuān",
+        "translations": [
+            "to bore through",
+            "to pierce",
+            "to perforate",
+            "to penetrate",
+            "to pass through",
+            "to dress",
+            "to wear",
+            "to put on",
+            "to thread"
+        ],
+        "vietnamese": "để trải qua, để xuyên thủng, đục lỗ, thâm nhập, đi qua, mặc quần áo, mặc, mặc, mặc, để xâu chuỗi",
+        "audio": "/audio/chuan1.mp3"
+    },
+    {
+        "id": 162,
+        "hanzi": "船",
+        "pinyin": "chuán",
+        "translations": [
+            "a boat",
+            "vessel",
+            "ship",
+            "CL:條|条",
+            "艘",
+            "隻|只[zhī]"
+        ],
+        "vietnamese": "Một chiếc thuyền, tàu, tàu, cl: 條 | 条, 艘, 隻 | [Zhī]",
+        "audio": "/audio/chuan2.mp3"
+    },
+    {
+        "id": 163,
+        "hanzi": "次",
+        "pinyin": "cì",
+        "translations": [
+            "next in sequence",
+            "second",
+            "the second (day, time etc)",
+            "secondary",
+            "vice-",
+            "sub-",
+            "infra-",
+            "inferior quality",
+            "substandard",
+            "order",
+            "sequence",
+            "hypo- (chemistry)",
+            "classifier for enumerated events: time"
+        ],
+        "vietnamese": "Tiếp theo theo trình tự, thứ hai, thứ hai (ngày, thời gian, v.v.), thứ cấp, phó, phụ, infra-, chất lượng kém, không đạt tiêu chuẩn, thứ tự, trình tự, hypo- (hóa học), phân loại",
+        "audio": "/audio/ci4.mp3"
+    },
+    {
+        "id": 164,
+        "hanzi": "从",
+        "pinyin": "cóng",
+        "translations": [
+            "from",
+            "via",
+            "passing through",
+            "through (a gap)",
+            "past",
+            "ever (followed by negative, meaning never)",
+            "(formerly pr.  and related to 縱|纵) to follow",
+            "to comply with",
+            "to obey",
+            "to join",
+            "to engage in",
+            "adopting some mode of action or attitude",
+            "follower",
+            "retainer",
+            "accessory",
+            "accomplice",
+            "related by common paternal grandfather or earlier ancestor"
+        ],
+        "vietnamese": "từ, qua, đi qua, xuyên qua (một khoảng cách), quá khứ, bao giờ (tiếp theo là tiêu cực, có nghĩa là không bao giờ), (trước đây là pr và liên quan đến 縱 |",
+        "audio": "/audio/cong2.mp3"
+    },
+    {
+        "id": 165,
+        "hanzi": "错",
+        "pinyin": "cuò",
+        "translations": [
+            "mistake",
+            "wrong",
+            "bad",
+            "interlocking",
+            "complex",
+            "to grind",
+            "to polish",
+            "to alternate",
+            "to stagger",
+            "to miss",
+            "to let slip",
+            "to evade",
+            "to inlay with gold or silver"
+        ],
+        "vietnamese": "sai lầm, sai, xấu, đan xen, phức tạp, nghiền, đánh bóng, thay thế, lảo đảo",
+        "audio": "/audio/cuo4.mp3"
+    },
+    {
+        "id": 166,
+        "hanzi": "打篮球",
+        "pinyin": "dá lán qiú",
+        "translations": [
+            "Play basketball"
+        ],
+        "vietnamese": "Chơi bóng rổ",
+        "audio": "/audio/da_lan_qiu2.mp3"
+    },
+    {
+        "id": 167,
+        "hanzi": "大家",
+        "pinyin": "dà jiā",
+        "translations": [
+            "everyone",
+            "influential family",
+            "great expert"
+        ],
+        "vietnamese": "Mọi người, gia đình có ảnh hưởng, chuyên gia tuyệt vời",
+        "audio": "/audio/da_jia1.mp3"
+    },
+    {
+        "id": 168,
+        "hanzi": "但是",
+        "pinyin": "dàn shì",
+        "translations": [
+            "but",
+            "however"
+        ],
+        "vietnamese": "Nhưng, tuy nhiên",
+        "audio": "/audio/dan_shi4.mp3"
+    },
+    {
+        "id": 169,
+        "hanzi": "到",
+        "pinyin": "dào",
+        "translations": [
+            "to (a place)",
+            "until (a time)",
+            "up to",
+            "to go",
+            "to arrive"
+        ],
+        "vietnamese": "đến (một nơi), cho đến khi (một thời gian), lên đến, để đi, đến",
+        "audio": "/audio/dao4.mp3"
+    },
+    {
+        "id": 170,
+        "hanzi": "得",
+        "pinyin": "de",
+        "translations": [
+            "structural particle: used after a verb (or adjective as main verb)",
+            "linking it to following phrase indicating effect",
+            "degree",
+            "possibility etc"
+        ],
+        "vietnamese": "Hạt cấu trúc: Được sử dụng sau một động từ (hoặc tính từ làm động từ chính), liên kết nó với cụm từ sau biểu thị hiệu ứng, mức độ, khả năng, v.v.",
+        "audio": "/audio/de5.mp3"
+    },
+    {
+        "id": 171,
+        "hanzi": "得",
+        "pinyin": "děi",
+        "translations": [
+            "to have to",
+            "must",
+            "ought to",
+            "to need to"
+        ],
+        "vietnamese": "Phải, phải, phải, cần phải",
+        "audio": "/audio/dei3.mp3"
+    },
+    {
+        "id": 172,
+        "hanzi": "弟弟",
+        "pinyin": "dì di",
+        "translations": [
+            "younger brother",
+            "CL:個|个",
+            "位[wèi]"
+        ],
+        "vietnamese": "em trai, cl: 個 | 个, 位 [wèi]",
+        "audio": "/audio/di_di4.mp3"
+    },
+    {
+        "id": 173,
+        "hanzi": "第一",
+        "pinyin": "dì yī",
+        "translations": [
+            "first",
+            "number one"
+        ],
+        "vietnamese": "Đầu tiên, số một",
+        "audio": "/audio/di_yi1.mp3"
+    },
+    {
+        "id": 174,
+        "hanzi": "懂",
+        "pinyin": "dǒng",
+        "translations": [
+            "to understand",
+            "to know"
+        ],
+        "vietnamese": "để hiểu, để biết",
+        "audio": "/audio/dong3.mp3"
+    },
+    {
+        "id": 175,
+        "hanzi": "房间",
+        "pinyin": "fáng jiān",
+        "translations": [
+            "room",
+            "CL:間|间[jiān]"
+        ],
+        "vietnamese": "Phòng, Cl: 間 | 间 [Jiān]",
+        "audio": "/audio/fang_jian1.mp3"
+    },
+    {
+        "id": 176,
+        "hanzi": "非常",
+        "pinyin": "fēi cháng",
+        "translations": [
+            "unusual",
+            "extraordinary",
+            "extreme",
+            "very",
+            "exceptional"
+        ],
+        "vietnamese": "Bất thường, phi thường, cực đoan, rất, đặc biệt",
+        "audio": "/audio/fei_chang2.mp3"
+    },
+    {
+        "id": 177,
+        "hanzi": "服务员",
+        "pinyin": "fú wù yuán",
+        "translations": [
+            "waiter",
+            "waitress",
+            "attendant",
+            "customer service personnel",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Người phục vụ, phục vụ phục vụ, tiếp viên, nhân viên dịch vụ khách hàng, CL: 個 | 个 [Gè]",
+        "audio": "/audio/fu_wu_yuan2.mp3"
+    },
+    {
+        "id": 178,
+        "hanzi": "高",
+        "pinyin": "gāo",
+        "translations": [
+            "high",
+            "tall",
+            "above average",
+            "loud",
+            "your (honorific)"
+        ],
+        "vietnamese": "cao, cao, trên trung bình, to, của bạn (danh dự)",
+        "audio": "/audio/gao1.mp3"
+    },
+    {
+        "id": 179,
+        "hanzi": "告诉",
+        "pinyin": "gào su",
+        "translations": [
+            "to tell",
+            "to inform",
+            "to let know"
+        ],
+        "vietnamese": "để nói, để thông báo, để cho biết",
+        "audio": "/audio/gao_su4.mp3"
+    },
+    {
+        "id": 180,
+        "hanzi": "哥哥",
+        "pinyin": "gē ge",
+        "translations": [
+            "older brother",
+            "CL:個|个",
+            "位[wèi]"
+        ],
+        "vietnamese": "Anh trai, Cl: 個 | 个, 位 [wèi]",
+        "audio": "/audio/ge_ge1.mp3"
+    },
+    {
+        "id": 181,
+        "hanzi": "给",
+        "pinyin": "gěi",
+        "translations": [
+            "to",
+            "for",
+            "for the benefit of",
+            "to give",
+            "to allow",
+            "to do sth (for sb)",
+            "(passive particle)"
+        ],
+        "vietnamese": "để, vì, vì lợi ích của, cho phép, cho phép, làm sth (cho sb), (hạt thụ động)",
+        "audio": "/audio/gei3.mp3"
+    },
+    {
+        "id": 182,
+        "hanzi": "公共汽车",
+        "pinyin": "gōng gòng qì chē",
+        "translations": [
+            "bus",
+            "CL:輛|辆",
+            "班[bān]"
+        ],
+        "vietnamese": "Xe buýt, Cl: 輛 | 辆, 班 [Bān]",
+        "audio": "/audio/gong_gong_qi_che1.mp3"
+    },
+    {
+        "id": 183,
+        "hanzi": "公斤",
+        "pinyin": "gōng jīn",
+        "translations": [
+            "kilogram (kg)"
+        ],
+        "vietnamese": "kg (kg)",
+        "audio": "/audio/gong_jin1.mp3"
+    },
+    {
+        "id": 184,
+        "hanzi": "公司",
+        "pinyin": "gōng sī",
+        "translations": [
+            "(business) company",
+            "company",
+            "firm",
+            "corporation",
+            "incorporated",
+            "CL:家[jiā]"
+        ],
+        "vietnamese": "(Kinh doanh) Công ty, Công ty, Công ty, Tập đoàn, Incorporated, CL: 家 [Jiā]",
+        "audio": "/audio/gong_si1.mp3"
+    },
+    {
+        "id": 185,
+        "hanzi": "贵",
+        "pinyin": "guì",
+        "translations": [
+            "expensive",
+            "noble",
+            "your (name)",
+            "precious"
+        ],
+        "vietnamese": "đắt tiền, cao quý, của bạn (tên), quý giá",
+        "audio": "/audio/gui4.mp3"
+    },
+    {
+        "id": 186,
+        "hanzi": "还",
+        "pinyin": "hái",
+        "translations": [
+            "still",
+            "still in progress",
+            "still more",
+            "yet",
+            "even more",
+            "in addition",
+            "fairly",
+            "passably (good)",
+            "as early as",
+            "even",
+            "also",
+            "else"
+        ],
+        "vietnamese": "Tuy nhiên, vẫn còn trong tiến trình, vẫn còn hơn, thậm chí còn hơn nữa, ngoài ra, một cách công bằng, có thể vượt qua (tốt), sớm nhất là",
+        "audio": "/audio/hai2.mp3"
+    },
+    {
+        "id": 187,
+        "hanzi": "孩子",
+        "pinyin": "hái zi",
+        "translations": [
+            "child"
+        ],
+        "vietnamese": "đứa trẻ",
+        "audio": "/audio/hai_zi2.mp3"
+    },
+    {
+        "id": 188,
+        "hanzi": "好吃",
+        "pinyin": "hǎo chī",
+        "translations": [
+            "tasty",
+            "delicious"
+        ],
+        "vietnamese": "ngon, ngon",
+        "audio": "/audio/hao_chi1.mp3"
+    },
+    {
+        "id": 189,
+        "hanzi": "号",
+        "pinyin": "hào",
+        "translations": [
+            "ordinal number",
+            "day of a month",
+            "mark",
+            "sign",
+            "business establishment",
+            "size",
+            "ship suffix",
+            "horn (wind instrument)",
+            "bugle call",
+            "assumed name",
+            "to take a pulse",
+            "classifier used to indicate number of people"
+        ],
+        "vietnamese": "Số thứ tự, ngày của một tháng, Mark, dấu hiệu, cơ sở kinh doanh, kích thước, hậu tố tàu, công cụ gió (nhạc cụ), cuộc gọi bugle, tên giả sử",
+        "audio": "/audio/hao4.mp3"
+    },
+    {
+        "id": 190,
+        "hanzi": "黑",
+        "pinyin": "hēi",
+        "translations": [
+            "black",
+            "dark",
+            "(loanword) to hack"
+        ],
+        "vietnamese": "đen, tối, (từ mượn) để hack",
+        "audio": "/audio/hei1.mp3"
+    },
+    {
+        "id": 191,
+        "hanzi": "红",
+        "pinyin": "hóng",
+        "translations": [
+            "red",
+            "popular",
+            "revolutionary",
+            "bonus"
+        ],
+        "vietnamese": "Màu đỏ, phổ biến, cách mạng, tiền thưởng",
+        "audio": "/audio/hong2.mp3"
+    },
+    {
+        "id": 192,
+        "hanzi": "欢迎",
+        "pinyin": "huān yíng",
+        "translations": [
+            "to welcome",
+            "welcome"
+        ],
+        "vietnamese": "Để chào mừng, chào mừng",
+        "audio": "/audio/huan_ying2.mp3"
+    },
+    {
+        "id": 193,
+        "hanzi": "还",
+        "pinyin": "huán",
+        "translations": [
+            "to pay back",
+            "to return"
+        ],
+        "vietnamese": "để trả lại, để trở lại",
+        "audio": "/audio/huan2.mp3"
+    },
+    {
+        "id": 194,
+        "hanzi": "回答",
+        "pinyin": "huí dá",
+        "translations": [
+            "to reply",
+            "to answer",
+            "the answer",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Trả lời, trả lời, câu trả lời, cl: 個 | 个 [Gè]",
+        "audio": "/audio/hui_da2.mp3"
+    },
+    {
+        "id": 195,
+        "hanzi": "机场",
+        "pinyin": "jī chǎng",
+        "translations": [
+            "airport",
+            "airfield",
+            "CL:家",
+            "處|处[chù]"
+        ],
+        "vietnamese": "Sân bay, sân bay, CL: 家, 處 | [Chù]",
+        "audio": "/audio/ji_chang3.mp3"
+    },
+    {
+        "id": 196,
+        "hanzi": "鸡蛋",
+        "pinyin": "jī dàn",
+        "translations": [
+            "(chicken) egg",
+            "hen's egg",
+            "CL:個|个",
+            "打[dá]"
+        ],
+        "vietnamese": "(gà) trứng, trứng của hen, cl: 個 | 个, 打 [Dá]",
+        "audio": "/audio/ji_dan4.mp3"
+    },
+    {
+        "id": 197,
+        "hanzi": "件",
+        "pinyin": "jiàn",
+        "translations": [
+            "item",
+            "component",
+            "classifier for events",
+            "things",
+            "clothes etc"
+        ],
+        "vietnamese": "Vật phẩm, thành phần, phân loại cho các sự kiện, đồ đạc, quần áo, v.v.",
+        "audio": "/audio/jian4.mp3"
+    },
+    {
+        "id": 198,
+        "hanzi": "教室",
+        "pinyin": "jiào shì",
+        "translations": [
+            "classroom",
+            "CL:間|间[jiān]"
+        ],
+        "vietnamese": "Lớp học, CL: 間 | 间 [Jiān]",
+        "audio": "/audio/jiao_shi4.mp3"
+    },
+    {
+        "id": 199,
+        "hanzi": "姐姐",
+        "pinyin": "jiě jie",
+        "translations": [
+            "older sister",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Chị gái, CL: 個 | 个 [Gè]",
+        "audio": "/audio/jie_jie3.mp3"
+    },
+    {
+        "id": 200,
+        "hanzi": "介绍",
+        "pinyin": "jiè shào",
+        "translations": [
+            "to introduce (sb to sb)",
+            "to give a presentation",
+            "to present (sb for a job etc)",
+            "introduction"
+        ],
+        "vietnamese": "Để giới thiệu (SB cho SB), để trình bày, trình bày (SB cho một công việc, v.v.), Giới thiệu",
+        "audio": "/audio/jie_shao4.mp3"
+    },
+    {
+        "id": 201,
+        "hanzi": "进",
+        "pinyin": "jìn",
+        "translations": [
+            "to advance",
+            "to enter",
+            "to come (or go) into",
+            "to receive or admit",
+            "to eat or drink",
+            "to submit or present",
+            "(used after a verb) into",
+            "in",
+            "to score a goal"
+        ],
+        "vietnamese": "để tiến lên, vào, vào, đến (hoặc đi) vào, để nhận hoặc thừa nhận, ăn hoặc uống, gửi hoặc trình bày, (được sử dụng sau một động từ)",
+        "audio": "/audio/jin4.mp3"
+    },
+    {
+        "id": 202,
+        "hanzi": "近",
+        "pinyin": "jìn",
+        "translations": [
+            "near",
+            "close to",
+            "approximately"
+        ],
+        "vietnamese": "gần, gần với, xấp xỉ",
+        "audio": "/audio/jin4.mp3"
+    },
+    {
+        "id": 203,
+        "hanzi": "就",
+        "pinyin": "jiù",
+        "translations": [
+            "at once",
+            "right away",
+            "only",
+            "just (emphasis)",
+            "as early as",
+            "already",
+            "as soon as",
+            "then",
+            "in that case",
+            "as many as",
+            "even if",
+            "to approach",
+            "to move towards",
+            "to undertake",
+            "to engage in",
+            "to suffer",
+            "subjected to",
+            "to accomplish",
+            "to take advantage of",
+            "to go with (of foods)",
+            "with regard to",
+            "concerning"
+        ],
+        "vietnamese": "ngay lập tức, ngay lập tức, chỉ, chỉ (nhấn mạnh), sớm nhất, ngay sau đó, trong trường hợp đó, nhiều như, ngay cả khi, tiếp cận, để tiến tới, thực hiện, tham gia, để chịu đựng",
+        "audio": "/audio/jiu4.mp3"
+    },
+    {
+        "id": 204,
+        "hanzi": "觉得",
+        "pinyin": "jué de",
+        "translations": [
+            "to think",
+            "to feel"
+        ],
+        "vietnamese": "suy nghĩ, để cảm nhận",
+        "audio": "/audio/jue_de2.mp3"
+    },
+    {
+        "id": 205,
+        "hanzi": "咖啡",
+        "pinyin": "kā fēi",
+        "translations": [
+            "coffee",
+            "CL:杯[bēi]"
+        ],
+        "vietnamese": "Cà phê, CL: 杯 [Bēi]",
+        "audio": "/audio/ka_fei1.mp3"
+    },
+    {
+        "id": 206,
+        "hanzi": "开始",
+        "pinyin": "kāi shǐ",
+        "translations": [
+            "to begin",
+            "beginning",
+            "to start",
+            "initial",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Để bắt đầu, bắt đầu, để bắt đầu, ban đầu, cl: 個 | [Gè]",
+        "audio": "/audio/kai_shi3.mp3"
+    },
+    {
+        "id": 207,
+        "hanzi": "考试",
+        "pinyin": "kǎo shì",
+        "translations": [
+            "to take an exam",
+            "exam",
+            "CL:次[cì]"
+        ],
+        "vietnamese": "Để làm bài kiểm tra, kỳ thi, CL: 次 [Cì]",
+        "audio": "/audio/kao_shi4.mp3"
+    },
+    {
+        "id": 208,
+        "hanzi": "可能",
+        "pinyin": "kě néng",
+        "translations": [
+            "might (happen)",
+            "possible",
+            "probable",
+            "possibility",
+            "probability",
+            "maybe",
+            "perhaps",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "có thể (xảy ra), có thể, có thể xảy ra, khả năng, xác suất, có lẽ, có lẽ, cl: 個 | 个 [gè]",
+        "audio": "/audio/ke_neng2.mp3"
+    },
+    {
+        "id": 209,
+        "hanzi": "可以",
+        "pinyin": "kě yǐ",
+        "translations": [
+            "can",
+            "may",
+            "possible",
+            "able to"
+        ],
+        "vietnamese": "có thể, có thể, có thể, có thể",
+        "audio": "/audio/ke_yi3.mp3"
+    },
+    {
+        "id": 210,
+        "hanzi": "课",
+        "pinyin": "kè",
+        "translations": [
+            "subject",
+            "course",
+            "CL: 門|门[mén]",
+            "class",
+            "lesson",
+            "CL:堂",
+            "節|节[jié]",
+            "to levy",
+            "tax",
+            "form of divination"
+        ],
+        "vietnamese": "Chủ đề, Khóa học, Cl: 門 | 门 [Mén], Lớp, Bài học, Cl: 堂, 節 |",
+        "audio": "/audio/ke4.mp3"
+    },
+    {
+        "id": 211,
+        "hanzi": "快",
+        "pinyin": "kuài",
+        "translations": [
+            "rapid",
+            "quick",
+            "speed",
+            "rate",
+            "soon",
+            "almost",
+            "to make haste",
+            "clever",
+            "sharp (of knives or wits)",
+            "forthright",
+            "plain-spoken",
+            "gratified",
+            "pleased",
+            "pleasant"
+        ],
+        "vietnamese": "nhanh chóng, nhanh chóng, tốc độ, tốc độ, sớm, gần như, để làm cho sự vội vàng, thông minh, sắc nét (của dao hoặc trí thông minh), thẳng thắn, nói rõ, hài lòng, hài lòng, dễ chịu",
+        "audio": "/audio/kuai4.mp3"
+    },
+    {
+        "id": 212,
+        "hanzi": "快乐",
+        "pinyin": "kuài lè",
+        "translations": [
+            "happy",
+            "merry"
+        ],
+        "vietnamese": "Hạnh phúc, vui vẻ",
+        "audio": "/audio/kuai_le4.mp3"
+    },
+    {
+        "id": 213,
+        "hanzi": "累",
+        "pinyin": "lèi",
+        "translations": [
+            "tired",
+            "weary",
+            "to strain",
+            "to wear out",
+            "to work hard"
+        ],
+        "vietnamese": "mệt mỏi, mệt mỏi, căng thẳng, hao mòn, làm việc chăm chỉ",
+        "audio": "/audio/lei4.mp3"
+    },
+    {
+        "id": 214,
+        "hanzi": "离",
+        "pinyin": "lí",
+        "translations": [
+            "to leave",
+            "to part from",
+            "to be away from",
+            "(in giving distances) from",
+            "without (sth)",
+            "independent of",
+            "one of the Eight Trigrams 八卦",
+            "symbolizing fire",
+            "☲"
+        ],
+        "vietnamese": "rời đi, một phần từ, xa, (trong khoảng cách) từ, không có (sth), độc lập với, một trong tám trigram, tượng trưng cho lửa, ☲",
+        "audio": "/audio/li2.mp3"
+    },
+    {
+        "id": 215,
+        "hanzi": "两",
+        "pinyin": "liǎng",
+        "translations": [
+            "both",
+            "two",
+            "ounce",
+            "some",
+            "a few",
+            "tael",
+            "weight equal to 50 grams"
+        ],
+        "vietnamese": "Cả hai, hai, ounce, một số, một vài, tael, trọng lượng bằng 50 gram",
+        "audio": "/audio/liang3.mp3"
+    },
+    {
+        "id": 216,
+        "hanzi": "路",
+        "pinyin": "lù",
+        "translations": [
+            "road",
+            "CL:條|条[tiáo]",
+            "journey",
+            "route",
+            "line (bus etc)",
+            "sort",
+            "kind"
+        ],
+        "vietnamese": "Đường, Cl: 條 |",
+        "audio": "/audio/lu4.mp3"
+    },
+    {
+        "id": 217,
+        "hanzi": "旅游",
+        "pinyin": "lǚ yóu",
+        "translations": [
+            "trip",
+            "journey",
+            "tourism",
+            "travel",
+            "tour"
+        ],
+        "vietnamese": "chuyến đi, hành trình, du lịch, du lịch, tour du lịch",
+        "audio": "/audio/lv_you2.mp3"
+    },
+    {
+        "id": 218,
+        "hanzi": "卖",
+        "pinyin": "mài",
+        "translations": [
+            "to sell",
+            "to betray",
+            "to spare no effort",
+            "to show off or flaunt"
+        ],
+        "vietnamese": "Bán, phản bội, không dành cho nỗ lực, để thể hiện hoặc phô trương",
+        "audio": "/audio/mai4.mp3"
+    },
+    {
+        "id": 219,
+        "hanzi": "慢",
+        "pinyin": "màn",
+        "translations": [
+            "slow"
+        ],
+        "vietnamese": "chậm",
+        "audio": "/audio/man4.mp3"
+    },
+    {
+        "id": 220,
+        "hanzi": "忙",
+        "pinyin": "máng",
+        "translations": [
+            "busy",
+            "hurriedly",
+            "to hurry",
+            "to rush"
+        ],
+        "vietnamese": "bận rộn, vội vàng, vội vàng, vội vàng",
+        "audio": "/audio/mang2.mp3"
+    },
+    {
+        "id": 221,
+        "hanzi": "每",
+        "pinyin": "měi",
+        "translations": [
+            "each",
+            "every"
+        ],
+        "vietnamese": "Mỗi, mỗi",
+        "audio": "/audio/mei3.mp3"
+    },
+    {
+        "id": 222,
+        "hanzi": "妹妹",
+        "pinyin": "mèi mei",
+        "translations": [
+            "younger sister",
+            "fig. younger woman (esp. girl friend or rival)",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "em gái, hình. Người phụ nữ trẻ hơn (đặc biệt là bạn gái hoặc đối thủ), Cl: 個 | 个 [Gè]",
+        "audio": "/audio/mei_mei4.mp3"
+    },
+    {
+        "id": 223,
+        "hanzi": "门",
+        "pinyin": "mén",
+        "translations": [
+            "gate",
+            "door",
+            "CL:扇[shàn]",
+            "gateway",
+            "doorway",
+            "CL:個|个[gè]",
+            "opening",
+            "valve",
+            "switch",
+            "way to do something",
+            "knack",
+            "family",
+            "house",
+            "(religious) sect",
+            "school (of thought)",
+            "class",
+            "category",
+            "phylum or division (taxonomy)",
+            "classifier for large guns",
+            "classifier for lessons",
+            "subjects",
+            "branches of technology"
+        ],
+        "vietnamese": "Cổng, Cửa, Cl: 扇 [Shàn], Cổng, Doorway, Cl: 個 |",
+        "audio": "/audio/men2.mp3"
+    },
+    {
+        "id": 224,
+        "hanzi": "男人",
+        "pinyin": "nán rén",
+        "translations": [
+            "a man",
+            "a male",
+            "men",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Một người đàn ông, một người đàn ông, đàn ông, cl: 個 | 个 [Gè]",
+        "audio": "/audio/nan_ren2.mp3"
+    },
+    {
+        "id": 225,
+        "hanzi": "您",
+        "pinyin": "nín",
+        "translations": [
+            "you (courteous, as opposed to informal 你)"
+        ],
+        "vietnamese": "bạn (lịch sự, trái ngược với không chính thức 你)",
+        "audio": "/audio/nin2.mp3"
+    },
+    {
+        "id": 226,
+        "hanzi": "牛奶",
+        "pinyin": "niú nǎi",
+        "translations": [
+            "cow's milk",
+            "CL:瓶",
+            "杯[bēi]"
+        ],
+        "vietnamese": "Sữa bò, Cl: 瓶, 杯 [Bēi]",
+        "audio": "/audio/niu_nai3.mp3"
+    },
+    {
+        "id": 227,
+        "hanzi": "女人",
+        "pinyin": "nǚ rén",
+        "translations": [
+            "woman"
+        ],
+        "vietnamese": "đàn bà",
+        "audio": "/audio/nv_ren2.mp3"
+    },
+    {
+        "id": 228,
+        "hanzi": "旁边",
+        "pinyin": "páng biān",
+        "translations": [
+            "lateral",
+            "side",
+            "to the side",
+            "beside"
+        ],
+        "vietnamese": "bên, bên, sang một bên, bên cạnh",
+        "audio": "/audio/pang_bian1.mp3"
+    },
+    {
+        "id": 229,
+        "hanzi": "跑步",
+        "pinyin": "pǎo bù",
+        "translations": [
+            "to walk quickly",
+            "to march",
+            "to run"
+        ],
+        "vietnamese": "đi bộ nhanh chóng, để diễu hành, để chạy",
+        "audio": "/audio/pao_bu4.mp3"
+    },
+    {
+        "id": 230,
+        "hanzi": "便宜",
+        "pinyin": "pián yi",
+        "translations": [
+            "small advantages",
+            "to let sb off lightly",
+            "cheap",
+            "inexpensive"
+        ],
+        "vietnamese": "những lợi thế nhỏ, để cho SB tắt nhẹ, rẻ, rẻ",
+        "audio": "/audio/pian_yi2.mp3"
+    },
+    {
+        "id": 231,
+        "hanzi": "票",
+        "pinyin": "piào",
+        "translations": [
+            "ticket",
+            "ballot",
+            "bank note",
+            "CL:張|张[zhāng]",
+            "person held for ransom",
+            "amateur performance of Chinese opera",
+            "classifier for shipments and business transactions (topolect)"
+        ],
+        "vietnamese": "Vé, lá phiếu, ghi chú ngân hàng, Cl: 張 |",
+        "audio": "/audio/piao4.mp3"
+    },
+    {
+        "id": 232,
+        "hanzi": "妻子",
+        "pinyin": "qī zi",
+        "translations": [
+            "wife",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Vợ, CL: 個 | 个 [Gè]",
+        "audio": "/audio/qi_zi1.mp3"
+    },
+    {
+        "id": 233,
+        "hanzi": "起床",
+        "pinyin": "qǐ chuáng",
+        "translations": [
+            "to get out of bed",
+            "to get up"
+        ],
+        "vietnamese": "ra khỏi giường, để đứng dậy",
+        "audio": "/audio/qi_chuang2.mp3"
+    },
+    {
+        "id": 234,
+        "hanzi": "千",
+        "pinyin": "qiān",
+        "translations": [
+            "a swing"
+        ],
+        "vietnamese": "một chiếc xích đu",
+        "audio": "/audio/qian1.mp3"
+    },
+    {
+        "id": 235,
+        "hanzi": "晴",
+        "pinyin": "qíng",
+        "translations": [
+            "clear",
+            "fine (weather)"
+        ],
+        "vietnamese": "Rõ ràng, tốt (thời tiết)",
+        "audio": "/audio/qing2.mp3"
+    },
+    {
+        "id": 236,
+        "hanzi": "去年",
+        "pinyin": "qù nián",
+        "translations": [
+            "last year"
+        ],
+        "vietnamese": "năm ngoái",
+        "audio": "/audio/qu_nian2.mp3"
+    },
+    {
+        "id": 237,
+        "hanzi": "让",
+        "pinyin": "ràng",
+        "translations": [
+            "to yield",
+            "to permit",
+            "to let sb do sth",
+            "to have sb do sth"
+        ],
+        "vietnamese": "để cho phép, để cho phép, để sb làm sth, để có sb do sth",
+        "audio": "/audio/rang4.mp3"
+    },
+    {
+        "id": 238,
+        "hanzi": "上班",
+        "pinyin": "shàng bān",
+        "translations": [
+            "to go to work",
+            "to be on duty",
+            "to start work",
+            "to go to the office"
+        ],
+        "vietnamese": "đi làm, làm nhiệm vụ, bắt đầu công việc, đến văn phòng",
+        "audio": "/audio/shang_ban1.mp3"
+    },
+    {
+        "id": 239,
+        "hanzi": "身体",
+        "pinyin": "shēn tǐ",
+        "translations": [
+            "(human) body",
+            "health",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "(con người) Cơ thể, Sức khỏe, Cl: 個 | 个 [Gè]",
+        "audio": "/audio/shen_ti3.mp3"
+    },
+    {
+        "id": 240,
+        "hanzi": "生病",
+        "pinyin": "shēng bìng",
+        "translations": [
+            "to fall ill"
+        ],
+        "vietnamese": "bị bệnh",
+        "audio": "/audio/sheng_bing4.mp3"
+    },
+    {
+        "id": 241,
+        "hanzi": "生日",
+        "pinyin": "shēng rì",
+        "translations": [
+            "birthday",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Sinh nhật, Cl: 個 | 个 [Gè]",
+        "audio": "/audio/sheng_ri4.mp3"
+    },
+    {
+        "id": 242,
+        "hanzi": "时间",
+        "pinyin": "shí jiān",
+        "translations": [
+            "time",
+            "period",
+            "CL:段[duàn]"
+        ],
+        "vietnamese": "Thời gian, khoảng thời gian, Cl: 段 [duàn]",
+        "audio": "/audio/shi_jian1.mp3"
+    },
+    {
+        "id": 243,
+        "hanzi": "事情",
+        "pinyin": "shì qing",
+        "translations": [
+            "affair",
+            "matter",
+            "thing",
+            "business",
+            "CL:件",
+            "樁|桩[zhuāng]"
+        ],
+        "vietnamese": "Chuyện tình, vấn đề, điều, kinh doanh, cl: 件, 樁 | 桩 [Zhuāng]",
+        "audio": "/audio/shi_qing4.mp3"
+    },
+    {
+        "id": 244,
+        "hanzi": "手表",
+        "pinyin": "shǒu biǎo",
+        "translations": [
+            "wrist watch",
+            "CL:塊|块",
+            "隻|只",
+            "個|个[gè]"
+        ],
+        "vietnamese": "Đồng hồ đeo tay, Cl: 塊 | 块, 隻 | 只, 個 | 个 [Gè]",
+        "audio": "/audio/shou_biao3.mp3"
+    },
+    {
+        "id": 245,
+        "hanzi": "手机",
+        "pinyin": "shǒu jī",
+        "translations": [
+            "cell phone",
+            "mobile phone",
+            "CL:部",
+            "支[zhī]"
+        ],
+        "vietnamese": "Điện thoại di động, điện thoại di động, CL: 部, [Zhī]",
+        "audio": "/audio/shou_ji1.mp3"
+    },
+    {
+        "id": 246,
+        "hanzi": "送",
+        "pinyin": "sòng",
+        "translations": [
+            "to deliver",
+            "to carry",
+            "to give (as a present)",
+            "to present (with)",
+            "to see off",
+            "to send"
+        ],
+        "vietnamese": "để giao",
+        "audio": "/audio/song4.mp3"
+    },
+    {
+        "id": 247,
+        "hanzi": "所以",
+        "pinyin": "suǒ yǐ",
+        "translations": [
+            "therefore",
+            "as a result",
+            "so"
+        ],
+        "vietnamese": "do đó, kết quả là",
+        "audio": "/audio/suo_yi3.mp3"
+    },
+    {
+        "id": 248,
+        "hanzi": "它",
+        "pinyin": "tā",
+        "translations": [
+            "it"
+        ],
+        "vietnamese": "Nó",
+        "audio": "/audio/ta1.mp3"
+    },
+    {
+        "id": 249,
+        "hanzi": "踢",
+        "pinyin": "tī",
+        "translations": [
+            "to kick",
+            "to play (e.g. soccer)"
+        ],
+        "vietnamese": "để đá, chơi (ví dụ: bóng đá)",
+        "audio": "/audio/ti1.mp3"
+    },
+    {
+        "id": 250,
+        "hanzi": "题",
+        "pinyin": "tí",
+        "translations": [
+            "topic",
+            "problem for discussion",
+            "exam question",
+            "subject",
+            "to inscribe",
+            "to mention",
+            "CL:個|个",
+            "道[dào]"
+        ],
+        "vietnamese": "Chủ đề, vấn đề thảo luận, câu hỏi thi, chủ đề, để ghi, đề cập đến, cl: 個 | 个, [dào]",
+        "audio": "/audio/ti2.mp3"
+    },
+    {
+        "id": 251,
+        "hanzi": "跳舞",
+        "pinyin": "tiào wǔ",
+        "translations": [
+            "to dance"
+        ],
+        "vietnamese": "để nhảy",
+        "audio": "/audio/tiao_wu3.mp3"
+    },
+    {
+        "id": 252,
+        "hanzi": "外",
+        "pinyin": "wài",
+        "translations": [
+            "outside",
+            "in addition",
+            "foreign",
+            "external"
+        ],
+        "vietnamese": "Ngoài ra, ngoài ra, nước ngoài, bên ngoài",
+        "audio": "/audio/wai4.mp3"
+    },
+    {
+        "id": 253,
+        "hanzi": "完",
+        "pinyin": "wán",
+        "translations": [
+            "to finish",
+            "to be over",
+            "whole",
+            "complete",
+            "entire"
+        ],
+        "vietnamese": "kết thúc, để kết thúc, toàn bộ, toàn bộ, toàn bộ",
+        "audio": "/audio/wan2.mp3"
+    },
+    {
+        "id": 254,
+        "hanzi": "玩",
+        "pinyin": "wán",
+        "translations": [
+            "toy",
+            "sth used for amusement",
+            "curio or antique (Taiwan pr. )",
+            "to play",
+            "to have fun",
+            "to trifle with",
+            "to keep sth for entertainment"
+        ],
+        "vietnamese": "Đồ chơi, STH được sử dụng để giải trí, Curio hoặc Antique (Đài Loan pr.), Để chơi, để vui chơi, để kéo dài, để giữ cho sth",
+        "audio": "/audio/wan2.mp3"
+    },
+    {
+        "id": 255,
+        "hanzi": "晚上",
+        "pinyin": "wǎn shang",
+        "translations": [
+            "evening",
+            "night",
+            "CL:個|个[gè]",
+            "in the evening"
+        ],
+        "vietnamese": "buổi tối, đêm, cl: 個 | 个 [gè], vào buổi tối",
+        "audio": "/audio/wan_shang3.mp3"
+    },
+    {
+        "id": 256,
+        "hanzi": "为",
+        "pinyin": "wèi",
+        "translations": [
+            "variant of 為|为",
+            "because of",
+            "for",
+            "to"
+        ],
+        "vietnamese": "biến thể của 為 |, vì, cho,",
+        "audio": "/audio/wei4.mp3"
+    },
+    {
+        "id": 257,
+        "hanzi": "问",
+        "pinyin": "wèn",
+        "translations": [
+            "to ask"
+        ],
+        "vietnamese": "để hỏi",
+        "audio": "/audio/wen4.mp3"
+    },
+    {
+        "id": 258,
+        "hanzi": "问题",
+        "pinyin": "wèn tí",
+        "translations": [
+            "question",
+            "problem",
+            "issue",
+            "topic",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Câu hỏi, Vấn đề, Vấn đề, Chủ đề, CL: 個 | 个 [Gè]",
+        "audio": "/audio/wen_ti2.mp3"
+    },
+    {
+        "id": 259,
+        "hanzi": "西瓜",
+        "pinyin": "xī guā",
+        "translations": [
+            "watermelon",
+            "CL:條|条[tiáo]"
+        ],
+        "vietnamese": "Dưa hấu, Cl: 條 | 条 [Tiáio]",
+        "audio": "/audio/xi_gua1.mp3"
+    },
+    {
+        "id": 260,
+        "hanzi": "希望",
+        "pinyin": "xī wàng",
+        "translations": [
+            "to wish for",
+            "to desire",
+            "hope CL:個|个[gè]"
+        ],
+        "vietnamese": "Mong muốn, mong muốn, hy vọng Cl: 個 | 个 [Gè]",
+        "audio": "/audio/xi_wang4.mp3"
+    },
+    {
+        "id": 261,
+        "hanzi": "洗",
+        "pinyin": "xǐ",
+        "translations": [
+            "to wash",
+            "to bathe",
+            "to develop (photo)"
+        ],
+        "vietnamese": "để rửa, tắm, để phát triển (ảnh)",
+        "audio": "/audio/xi3.mp3"
+    },
+    {
+        "id": 262,
+        "hanzi": "向",
+        "pinyin": "xiàng",
+        "translations": [
+            "towards",
+            "to face",
+            "to turn towards",
+            "direction",
+            "to support",
+            "to side with",
+            "shortly before",
+            "formerly",
+            "always",
+            "all along"
+        ],
+        "vietnamese": "hướng tới, đối mặt, để quay về phía, hướng, để hỗ trợ, sang bên, ngay trước đó, trước đây, luôn luôn,",
+        "audio": "/audio/xiang4.mp3"
+    },
+    {
+        "id": 263,
+        "hanzi": "小时",
+        "pinyin": "xiǎo shí",
+        "translations": [
+            "hour",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Giờ, Cl: 個 | 个 [Gè]",
+        "audio": "/audio/xiao_shi2.mp3"
+    },
+    {
+        "id": 264,
+        "hanzi": "笑",
+        "pinyin": "xiào",
+        "translations": [
+            "laugh",
+            "smile",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Cười, cười, Cl: 個 | 个 [Gè]",
+        "audio": "/audio/xiao4.mp3"
+    },
+    {
+        "id": 265,
+        "hanzi": "新",
+        "pinyin": "xīn",
+        "translations": [
+            "new",
+            "newly",
+            "meso- (chemistry)"
+        ],
+        "vietnamese": "Mới, Mới, Meso- (Hóa học)",
+        "audio": "/audio/xin1.mp3"
+    },
+    {
+        "id": 266,
+        "hanzi": "姓",
+        "pinyin": "xìng",
+        "translations": [
+            "family name",
+            "surname",
+            "name",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Tên gia đình, họ, tên, cl: 個 | 个 [Gè]",
+        "audio": "/audio/xing4.mp3"
+    },
+    {
+        "id": 267,
+        "hanzi": "休息",
+        "pinyin": "xiū xi",
+        "translations": [
+            "rest",
+            "to rest"
+        ],
+        "vietnamese": "Nghỉ ngơi, để nghỉ ngơi",
+        "audio": "/audio/xiu_xi1.mp3"
+    },
+    {
+        "id": 268,
+        "hanzi": "雪",
+        "pinyin": "xuě",
+        "translations": [
+            "snow",
+            "snowfall",
+            "CL:場|场[cháng]",
+            "to have the appearance of snow",
+            "to wipe away",
+            "off or out",
+            "to clean"
+        ],
+        "vietnamese": "tuyết, tuyết rơi, cl: 場 | 场 [Cháng], để có sự xuất hiện của tuyết, để lau sạch, tắt hoặc ra",
+        "audio": "/audio/xue3.mp3"
+    },
+    {
+        "id": 269,
+        "hanzi": "颜色",
+        "pinyin": "yán sè",
+        "translations": [
+            "color",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Màu sắc, Cl: 個 | 个 [Gè]",
+        "audio": "/audio/yan_se4.mp3"
+    },
+    {
+        "id": 270,
+        "hanzi": "眼睛",
+        "pinyin": "yǎn jing",
+        "translations": [
+            "eye",
+            "CL:隻|只",
+            "雙|双[shuāng]"
+        ],
+        "vietnamese": "Mắt, Cl: 隻 | 只, 雙 | [Shuāng]",
+        "audio": "/audio/yan_jing3.mp3"
+    },
+    {
+        "id": 271,
+        "hanzi": "羊肉",
+        "pinyin": "yáng ròu",
+        "translations": [
+            "mutton"
+        ],
+        "vietnamese": "thịt cừu",
+        "audio": "/audio/yang_rou4.mp3"
+    },
+    {
+        "id": 272,
+        "hanzi": "药",
+        "pinyin": "yào",
+        "translations": [
+            "medicine",
+            "drug",
+            "cure",
+            "CL:種|种",
+            "服[fù]"
+        ],
+        "vietnamese": "Y học, Thuốc, Cure, Cl: 種 | 种, 服 [fù]",
+        "audio": "/audio/yao4.mp3"
+    },
+    {
+        "id": 273,
+        "hanzi": "要",
+        "pinyin": "yào",
+        "translations": [
+            "important",
+            "vital",
+            "to want",
+            "will",
+            "going to (as future auxiliary)",
+            "may",
+            "must",
+            "(used in a comparison) must be",
+            "probably"
+        ],
+        "vietnamese": "quan trọng, quan trọng, để muốn, ý chí, sẽ (như phụ trợ trong tương lai), có thể, phải, (được sử dụng trong một so sánh) phải, có lẽ là",
+        "audio": "/audio/yao4.mp3"
+    },
+    {
+        "id": 274,
+        "hanzi": "也",
+        "pinyin": "yě",
+        "translations": [
+            "also",
+            "too",
+            "(in Classical Chinese) final particle implying affirmation"
+        ],
+        "vietnamese": "Ngoài ra, cũng vậy, (trong cổ điển Trung Quốc) Hạt cuối cùng ngụ ý sự khẳng định",
+        "audio": "/audio/ye3.mp3"
+    },
+    {
+        "id": 275,
+        "hanzi": "已经",
+        "pinyin": "yǐ jīng",
+        "translations": [
+            "already"
+        ],
+        "vietnamese": "đã",
+        "audio": "/audio/yi_jing1.mp3"
+    },
+    {
+        "id": 276,
+        "hanzi": "一起",
+        "pinyin": "yī qǐ",
+        "translations": [
+            "in the same place",
+            "together",
+            "with",
+            "altogether (in total)"
+        ],
+        "vietnamese": "ở cùng một nơi, cùng nhau, với, hoàn toàn (tổng cộng)",
+        "audio": "/audio/yi_qi3.mp3"
+    },
+    {
+        "id": 277,
+        "hanzi": "意思",
+        "pinyin": "yì si",
+        "translations": [
+            "idea",
+            "opinion",
+            "meaning",
+            "wish",
+            "desire",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Ý tưởng, ý kiến, ý nghĩa, mong muốn, mong muốn, cl: 個 | 个 [Gè]",
+        "audio": "/audio/yi_si4.mp3"
+    },
+    {
+        "id": 278,
+        "hanzi": "阴",
+        "pinyin": "yīn",
+        "translations": [
+            "overcast (weather)",
+            "cloudy",
+            "shady",
+            "Yin (the negative principle of Yin and Yang)",
+            "negative (electric.)",
+            "feminine",
+            "moon",
+            "implicit",
+            "hidden",
+            "genitalia"
+        ],
+        "vietnamese": "u ám (thời tiết), mây, râm mát, âm (nguyên tắc tiêu cực của âm dương), tiêu cực (điện.), nữ tính, mặt trăng, ẩn, ẩn, cơ quan sinh dục",
+        "audio": "/audio/yin1.mp3"
+    },
+    {
+        "id": 279,
+        "hanzi": "因为",
+        "pinyin": "yīn wèi",
+        "translations": [
+            "because",
+            "owing to",
+            "on account of"
+        ],
+        "vietnamese": "bởi vì, do, trên tài khoản của",
+        "audio": "/audio/yin_wei4.mp3"
+    },
+    {
+        "id": 280,
+        "hanzi": "游泳",
+        "pinyin": "yóu yǒng",
+        "translations": [
+            "swimming",
+            "to swim"
+        ],
+        "vietnamese": "Bơi, bơi",
+        "audio": "/audio/you_yong3.mp3"
+    },
+    {
+        "id": 281,
+        "hanzi": "右边",
+        "pinyin": "yòu bian",
+        "translations": [
+            "right side",
+            "right",
+            "to the right"
+        ],
+        "vietnamese": "bên phải, phải, bên phải",
+        "audio": "/audio/you_bian4.mp3"
+    },
+    {
+        "id": 282,
+        "hanzi": "鱼",
+        "pinyin": "yú",
+        "translations": [
+            "fish",
+            "CL:條|条",
+            "尾[wěi]"
+        ],
+        "vietnamese": "Cá, cl: 條 | 条, 尾 [wěi]",
+        "audio": "/audio/yu2.mp3"
+    },
+    {
+        "id": 283,
+        "hanzi": "元",
+        "pinyin": "yuán",
+        "translations": [
+            "Chinese monetary unit",
+            "dollar",
+            "primary",
+            "first"
+        ],
+        "vietnamese": "Đơn vị tiền tệ Trung Quốc, đô la, chính, đầu tiên",
+        "audio": "/audio/yuan2.mp3"
+    },
+    {
+        "id": 284,
+        "hanzi": "远",
+        "pinyin": "yuǎn",
+        "translations": [
+            "far",
+            "distant",
+            "remote"
+        ],
+        "vietnamese": "xa, xa, từ xa",
+        "audio": "/audio/yuan3.mp3"
+    },
+    {
+        "id": 285,
+        "hanzi": "运动",
+        "pinyin": "yùn dòng",
+        "translations": [
+            "to move",
+            "to exercise",
+            "sports",
+            "exercise",
+            "motion",
+            "movement",
+            "campaign",
+            "CL:場|场[chǎng]"
+        ],
+        "vietnamese": "Để di chuyển, tập thể dục, thể thao, tập thể dục, chuyển động, chuyển động, chiến dịch, cl: 場 | 场 [chǎng]",
+        "audio": "/audio/yun_dong4.mp3"
+    },
+    {
+        "id": 286,
+        "hanzi": "再",
+        "pinyin": "zài",
+        "translations": [
+            "again",
+            "once more",
+            "re-",
+            "second",
+            "another",
+            "then (after sth, and not until then)"
+        ],
+        "vietnamese": "Một lần nữa, một lần nữa, lại, thứ hai, người khác, sau đó (sau sth, và cho đến lúc đó)",
+        "audio": "/audio/zai4.mp3"
+    },
+    {
+        "id": 287,
+        "hanzi": "早上",
+        "pinyin": "zǎo shang",
+        "translations": [
+            "early morning",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Sáng sớm, Cl: 個 | 个 [Gè]",
+        "audio": "/audio/zao_shang3.mp3"
+    },
+    {
+        "id": 288,
+        "hanzi": "张",
+        "pinyin": "zhāng",
+        "translations": [
+            "to open up",
+            "to spread",
+            "sheet of paper",
+            "classifier for flat objects",
+            "sheet",
+            "classifier for votes"
+        ],
+        "vietnamese": "Để mở ra, để lan truyền, tờ giấy, phân loại cho các đối tượng phẳng, tờ, phân loại để bỏ phiếu",
+        "audio": "/audio/zhang1.mp3"
+    },
+    {
+        "id": 289,
+        "hanzi": "长",
+        "pinyin": "zhǎng",
+        "translations": [
+            "chief",
+            "head",
+            "elder",
+            "to grow",
+            "to develop",
+            "to increase",
+            "to enhance"
+        ],
+        "vietnamese": "trưởng, người đứng đầu, người cao tuổi, để phát triển, phát triển, tăng cường, để tăng cường",
+        "audio": "/audio/zhang3.mp3"
+    },
+    {
+        "id": 290,
+        "hanzi": "丈夫",
+        "pinyin": "zhàng fu",
+        "translations": [
+            "husband",
+            "CL:個|个[gè]"
+        ],
+        "vietnamese": "Chồng, CL: 個 | 个 [Gè]",
+        "audio": "/audio/zhang_fu4.mp3"
+    },
+    {
+        "id": 291,
+        "hanzi": "找",
+        "pinyin": "zhǎo",
+        "translations": [
+            "to try to find",
+            "to look for",
+            "to call on sb",
+            "to find",
+            "to seek",
+            "to return",
+            "to give change"
+        ],
+        "vietnamese": "Để cố gắng tìm, để tìm kiếm, kêu gọi SB, để tìm, tìm kiếm, trở lại, để thay đổi",
+        "audio": "/audio/zhao3.mp3"
+    },
+    {
+        "id": 292,
+        "hanzi": "着",
+        "pinyin": "zhe",
+        "translations": [
+            "aspect particle indicating action in progress"
+        ],
+        "vietnamese": "Hạt khía cạnh biểu thị hành động đang diễn ra",
+        "audio": "/audio/zhe5.mp3"
+    },
+    {
+        "id": 293,
+        "hanzi": "真",
+        "pinyin": "zhēn",
+        "translations": [
+            "really",
+            "truly",
+            "indeed",
+            "real",
+            "true",
+            "genuine"
+        ],
+        "vietnamese": "Thực sự, thực sự, thực sự, thực sự, chân thật, chân thật",
+        "audio": "/audio/zhen1.mp3"
+    },
+    {
+        "id": 294,
+        "hanzi": "正在",
+        "pinyin": "zhèng zài",
+        "translations": [
+            "in the process of (doing something or happening)",
+            "while (doing)"
+        ],
+        "vietnamese": "trong quá trình (làm điều gì đó hoặc xảy ra), trong khi (làm)",
+        "audio": "/audio/zheng_zai4.mp3"
+    },
+    {
+        "id": 295,
+        "hanzi": "知道",
+        "pinyin": "zhī dào",
+        "translations": [
+            "to know",
+            "to be aware of",
+            "also pron. [zhī dao]"
+        ],
+        "vietnamese": "Để biết, để nhận thức, cũng phát âm. [Zhī Dao]",
+        "audio": "/audio/zhi_dao4.mp3"
+    },
+    {
+        "id": 296,
+        "hanzi": "准备",
+        "pinyin": "zhǔn bèi",
+        "translations": [
+            "preparation",
+            "to prepare",
+            "to intend",
+            "to be about to",
+            "reserve (fund)"
+        ],
+        "vietnamese": "Chuẩn bị, chuẩn bị, dự định, sắp tới, dự trữ (Quỹ)",
+        "audio": "/audio/zhun_bei4.mp3"
+    },
+    {
+        "id": 297,
+        "hanzi": "自行车",
+        "pinyin": "zì xíng chē",
+        "translations": [
+            "bicycle",
+            "bike",
+            "CL:輛|辆[liàng]"
+        ],
+        "vietnamese": "Xe đạp, xe đạp, CL: 輛 | 辆 [liàng]",
+        "audio": "/audio/zi_xing_che1.mp3"
+    },
+    {
+        "id": 298,
+        "hanzi": "走",
+        "pinyin": "zǒu",
+        "translations": [
+            "to walk",
+            "to go",
+            "to run",
+            "to move (of vehicle)",
+            "to visit",
+            "to leave",
+            "to go away",
+            "to die (euph.)",
+            "from",
+            "through",
+            "away (in compound verbs, such as 撤走)",
+            "to change (shape, form, meaning)"
+        ],
+        "vietnamese": "đi bộ, đi, chạy, di chuyển (của xe), đến thăm, rời đi, đi, đi, chết (Euph.), Từ, qua, đi (trong các động từ hợp chất, như 撤走), để thay đổi (hình dạng, hình thức, nghĩa là",
+        "audio": "/audio/zou3.mp3"
+    },
+    {
+        "id": 299,
+        "hanzi": "最",
+        "pinyin": "zuì",
+        "translations": [
+            "most",
+            "the most",
+            "-est (superlative suffix)"
+        ],
+        "vietnamese": "Hầu hết, nhất, -est (hậu tố siêu hạng)",
+        "audio": "/audio/zui4.mp3"
+    },
+    {
+        "id": 300,
+        "hanzi": "左边",
+        "pinyin": "zuǒ bian",
+        "translations": [
+            "left",
+            "the left side",
+            "to the left of"
+        ],
+        "vietnamese": "bên trái, bên trái, bên trái của",
+        "audio": "/audio/zuo_bian3.mp3"
+    }
+]
